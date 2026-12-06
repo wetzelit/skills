@@ -23,6 +23,14 @@ Twelve skills that work together. Start with the hub, `music-video-studio`: it h
 
 The vendor-neutral tool layer is in `video-vendor-setup` (with `references/capability-mapping.md`, an example mapping that uses Suno and Runway as examples only). The first conversation is in `music-video-studio/music-video-studio/references/getting-started.md`.
 
+## extract-taste
+
+One skill, forked from https://github.com/ibelick/skills at commit aa3806d9817883d1c9d7a0a31d14d22d2da06571, MIT, Copyright (c) 2026 Julien Thibeaut. See the skill folder's `README.md`, `LICENSE` and `NOTICE`.
+
+| Skill | What it does |
+|---|---|
+| [`extract-taste`](extract-taste/SKILL.md) | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
+
 ## Adding a suite
 
 Make a new folder under `agent-skills/`, add skills inside it, and add a section and table here. See `CONTRIBUTING.md`.

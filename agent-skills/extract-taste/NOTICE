@@ -1,0 +1,13 @@
+extract-taste in this folder is derived from the extract-taste skill in:
+
+  https://github.com/ibelick/skills
+  path: skills/extract-taste
+  commit: aa3806d9817883d1c9d7a0a31d14d22d2da06571
+
+Copyright (c) 2026 Julien Thibeaut
+
+Licensed under the MIT License. A copy of the licence is in the LICENSE file
+in this folder. The original permission notice is included there, as required.
+
+Changes in this fork are also released under the MIT License. They are listed
+in ROADMAP.md (proposed work) and, for what was applied, in README.md.

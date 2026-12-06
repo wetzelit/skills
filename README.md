@@ -18,6 +18,7 @@ This repository is the source of truth for these generic skills. Improvements ar
 | Suite | Skills | What it does |
 |---|---|---|
 | `music-video-studio` | 12 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
+| `extract-taste` | 1 | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
 
 Helper scripts that some checks call (cut counting, hair-lock drift, lip-sync and mouth-to-vocal checks, loudness and pause checks, wording lint) live in a separate repository: https://github.com/wetzelit/music-video-studio-helpers . If a helper script is missing, the skill reports that check as NOT RUN, never PASS.
 
@@ -34,6 +35,10 @@ mkdir -p ~/.claude/skills && cp -R agent-skills/music-video-studio/* ~/.claude/s
 
 # Cursor and Codex, all your projects
 mkdir -p ~/.agents/skills && cp -R agent-skills/music-video-studio/* ~/.agents/skills/
+
+# extract-taste (its own skill folder, not part of the music-video-studio suite)
+mkdir -p ~/.claude/skills && cp -R agent-skills/extract-taste ~/.claude/skills/
+mkdir -p ~/.agents/skills && cp -R agent-skills/extract-taste ~/.agents/skills/
 ```
 
 Where each tool looks. Checked against the tool's own documentation on 2026-12-06, except where marked unverified:
@@ -65,6 +70,7 @@ Some community catalogs report that Meta's Muse assistant has no official skill-
 
 ## Attribution
 
+- extract-taste: fork of the `extract-taste` skill from https://github.com/ibelick/skills at commit aa3806d9817883d1c9d7a0a31d14d22d2da06571, MIT, Copyright (c) 2026 Julien Thibeaut. The skill folder keeps the original license notice and a `NOTICE` file.
 - Song master check: adapted from the approach of Doc Mastro, https://x.ai/bot/LfusEYekLTkgno9tTyBA_. The share page at that link shows it as "Doc Mastro by Rich". The bot.store listing that points to the same link names the maker as Creator by Nature (@creatorxnature), version 1, published 2026-10-27. This credit records both and does not treat them as the same person. Approach only; no text was copied, and no license notice was published with the source.
 
 ## License

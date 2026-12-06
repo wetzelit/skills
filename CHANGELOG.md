@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.1.0] - 2026-12-06
+
+### Added
+- `agent-skills/extract-taste/`: a fork of the `extract-taste` skill from https://github.com/ibelick/skills at commit aa3806d9817883d1c9d7a0a31d14d22d2da06571, MIT, Copyright (c) 2026 Julien Thibeaut. Turns a visual reference into a canvas of its taste in real code.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
