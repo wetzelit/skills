@@ -2,6 +2,12 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.2.0] - 2026-12-06
+
+### Added
+- Eight Music Video Studio companions under `agent-skills/music-video-studio/`: `video-bot` (router for installs that use that name; house rules stay in the hub), `music-video-getting-started` (first-run walkthrough; follows `references/getting-started.md`), `studio-channel-slate` and `studio-video-lock-sheet` (compatibility names for `channel-slate` and `video-lock-sheet`), `diegetic-hud-overlay`, `kinetic-lyric-type`, `lyric-explainer-graphics`, and `clone-multiplication-montage`.
+- README skill counts updated from 12 to 20: the top-level skills table, the install note ("Install all twenty `music-video-studio` skills together"), and the suite intro in `agent-skills/README.md`. The 1.0.0 changelog entry still describes the original twelve-skill release. The 1.1.0 entry (extract-taste) is unchanged.
+
 ## [1.1.0] - 2026-12-06
 
 ### Added

@@ -17,7 +17,7 @@ This repository is the source of truth for these generic skills. Improvements ar
 
 | Suite | Skills | What it does |
 |---|---|---|
-| `music-video-studio` | 12 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
+| `music-video-studio` | 20 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
 | `extract-taste` | 1 | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
 
 Helper scripts that some checks call (cut counting, hair-lock drift, lip-sync and mouth-to-vocal checks, loudness and pause checks, wording lint) live in a separate repository: https://github.com/wetzelit/music-video-studio-helpers . If a helper script is missing, the skill reports that check as NOT RUN, never PASS.
@@ -55,7 +55,7 @@ The format itself is specified at https://agentskills.io/specification (`name` m
 Notes:
 
 1. Restart the tool, or start a new session, if a new skill does not appear. Some tools watch the folder and pick changes up on their own.
-2. Install all twelve `music-video-studio` skills together: the hub skill and the pipeline skills point to each other by name.
+2. Install all twenty `music-video-studio` skills together: the hub skill and the pipeline skills point to each other by name.
 3. The skills' `references/` folders travel with them; copy whole skill folders, not only `SKILL.md`.
 
 ### Fallback: paste into your agent's instructions

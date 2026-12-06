@@ -4,7 +4,7 @@ Every skill here is a folder with a `SKILL.md` file in the open Agent Skills for
 
 ## music-video-studio
 
-Twelve skills that work together. Start with the hub, `music-video-studio`: it holds the house rules, the spend rule and the posting rule that every other skill in the suite points to. Helper scripts: https://github.com/wetzelit/music-video-studio-helpers .
+Twenty skills that work together. Start with the hub, `music-video-studio`: it holds the house rules, the spend rule and the posting rule that every other skill in the suite points to. Helper scripts: https://github.com/wetzelit/music-video-studio-helpers .
 
 | Skill | What it does |
 |---|---|
@@ -20,6 +20,14 @@ Twelve skills that work together. Start with the hub, `music-video-studio`: it h
 | [`video-lock-sheet`](music-video-studio/video-lock-sheet/SKILL.md) | Defines and maintains the video lock sheet, the required input to every video skill: character, asymmetry, look, fonts, overlay styles, performance lines, spend cap and more, plus the look probe, faceless lead rules, performance direction, identity gate, hair lock and figure realism checks. |
 | [`video-edit-check`](music-video-studio/video-edit-check/SKILL.md) | Edits, exports and quality-checks video: modes for edit and export, stills and clips at a named range, and highlights from long recordings; finishing specs, quality control (QC) with ffmpeg checks, cut-pace gate, picture edit, light continuity, sound design, lo-fi finish, vertical cutdowns, and the storyboard audit that blocks paid generation. |
 | [`audio-check`](music-video-studio/audio-check/SKILL.md) | Audio checks for song-driven video: Part 0 before song generation, Part A stutter, stems, word alignment, pause and balance checks before picture, Part B lip-sync quality and mouth-to-vocal checks after sung clips, and the song master check with a release checklist. |
+| [`video-bot`](music-video-studio/video-bot/SKILL.md) | Router for installs or prompts that name video-bot: routes music, cinematic and explainer videos, motion graphics, edits of existing footage, and channel planning to the Music Video Studio skills, and uses the studio companions. House rules stay in the `music-video-studio` hub. |
+| [`music-video-getting-started`](music-video-studio/music-video-getting-started/SKILL.md) | First-run walkthrough after the skills are installed: what to connect, the setup questions, and what the skill set will never do without the user's yes. Follows the hub reference `music-video-studio/references/getting-started.md`. |
+| [`studio-channel-slate`](music-video-studio/studio-channel-slate/SKILL.md) | Compatibility name for `channel-slate`. Use when a prompt or the `video-bot` router asks what a channel should make next under this name. Follow `channel-slate` for the steps. |
+| [`studio-video-lock-sheet`](music-video-studio/studio-video-lock-sheet/SKILL.md) | Compatibility name for `video-lock-sheet`. Use when a prompt or the `video-bot` router asks for the per-video lock sheet under this name. Follow `video-lock-sheet` for the fields and checks. |
+| [`diegetic-hud-overlay`](music-video-studio/diegetic-hud-overlay/SKILL.md) | Step-by-step method for a persistent on-screen heads-up display (HUD) layer built on clean plates, never by the video model. Complements the short HUD rules in `text-overlay-styles`. |
+| [`kinetic-lyric-type`](music-video-studio/kinetic-lyric-type/SKILL.md) | Step-by-step method for word-timed kinetic lyric typography from a lock sheet and forced-aligned word times. Complements the short kinetic-lyric rules in `text-overlay-styles`. |
+| [`lyric-explainer-graphics`](music-video-studio/lyric-explainer-graphics/SKILL.md) | Step-by-step method for sparse, beat-timed explainer graphics tied to sung lines, with sourced facts or an illustrative label. Complements the short explainer-graphics rules in `text-overlay-styles`. |
+| [`clone-multiplication-montage`](music-video-studio/clone-multiplication-montage/SKILL.md) | Free compositing method for one character appearing as many copies, with identical-clone rules and a screen-wall wardrobe exception. Face-locked leads need a yes or no on the lock sheet before any tiles are built. |
 
 The vendor-neutral tool layer is in `video-vendor-setup` (with `references/capability-mapping.md`, an example mapping that uses Suno and Runway as examples only). The first conversation is in `music-video-studio/music-video-studio/references/getting-started.md`.
 
