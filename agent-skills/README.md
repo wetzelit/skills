@@ -4,7 +4,7 @@ Every skill here is a folder with a `SKILL.md` file in the open Agent Skills for
 
 ## music-video-studio
 
-Twenty skills that work together. Start with the hub, `music-video-studio`: it holds the house rules, the spend rule and the posting rule that every other skill in the suite points to. Helper scripts: https://github.com/wetzelit/music-video-studio-helpers .
+Twenty-four skills that work together. Start with the hub, `music-video-studio`: it holds the house rules, the spend rule and the posting rule that every other skill in the suite points to. Helper scripts: https://github.com/wetzelit/music-video-studio-helpers .
 
 | Skill | What it does |
 |---|---|
@@ -28,6 +28,10 @@ Twenty skills that work together. Start with the hub, `music-video-studio`: it h
 | [`kinetic-lyric-type`](music-video-studio/kinetic-lyric-type/SKILL.md) | Step-by-step method for word-timed kinetic lyric typography from a lock sheet and forced-aligned word times. Complements the short kinetic-lyric rules in `text-overlay-styles`. |
 | [`lyric-explainer-graphics`](music-video-studio/lyric-explainer-graphics/SKILL.md) | Step-by-step method for sparse, beat-timed explainer graphics tied to sung lines, with sourced facts or an illustrative label. Complements the short explainer-graphics rules in `text-overlay-styles`. |
 | [`clone-multiplication-montage`](music-video-studio/clone-multiplication-montage/SKILL.md) | Free compositing method for one character appearing as many copies, with identical-clone rules and a screen-wall wardrobe exception. Face-locked leads need a yes or no on the lock sheet before any tiles are built. |
+| [`ai-dance-choreography`](music-video-studio/ai-dance-choreography/SKILL.md) | Plans dancing in an artificial-intelligence (AI) generated video: beat-maps the track into 8-counts, writes the count sheet, sets the energy arc, and plans clone unison, mirrored pairs and freezes before any dance clip is generated. |
+| [`figure-realism-gate`](music-video-studio/figure-realism-gate/SKILL.md) | Four pass-or-fail checks (count, per-row scale, ground contact, hands and footwear) with evidence, before any still or clip with people goes to the user. Same checks as the figure-realism section in `video-lock-sheet`. |
+| [`storyboard-audit`](music-video-studio/storyboard-audit/SKILL.md) | Pass-or-fail gates on a shot board after every edit and before paid generation, including the look-probe gate, plus a one-card-per-shot review sheet. A fail blocks spend. If this skill and `video-edit-check` disagree, `video-edit-check` wins. |
+| [`video-cut-review`](music-video-studio/video-cut-review/SKILL.md) | Independent technical and story review of a test clip, excerpt, preview or final cut, with timestamped stills, a picture-versus-sound pass, and a first-viewer check. The maker never reviews its own cut. |
 
 The vendor-neutral tool layer is in `video-vendor-setup` (with `references/capability-mapping.md`, an example mapping that uses Suno and Runway as examples only). The first conversation is in `music-video-studio/music-video-studio/references/getting-started.md`.
 
@@ -38,6 +42,17 @@ One skill, forked from https://github.com/ibelick/skills at commit aa3806d981788
 | Skill | What it does |
 |---|---|
 | [`extract-taste`](extract-taste/SKILL.md) | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
+
+## writing
+
+Four writing skills (`x-banner` uses `video-edit-check` for video finishing).
+
+| Skill | What it does |
+|---|---|
+| [`explainer`](writing/explainer/SKILL.md) | Mechanism-first written explainer at a chosen reader level (sixth grade, ninth grade, adult non-specialist, or expert). Not for a narrated explainer video. |
+| [`meaning-preserving-revision`](writing/meaning-preserving-revision/SKILL.md) | Revises a draft the user wrote for structure and clarity, keeping meaning, facts and voice, and returns a fact-lock check. Never sends. |
+| [`x-banner`](writing/x-banner/SKILL.md) | Still and short animated banners for posts and articles, in 16:9 and 9:16, with exact requested text as a code overlay. Never posts. |
+| [`xarticle-pro`](writing/xarticle-pro/SKILL.md) | Thought-leadership article with a topic-overlap check before drafting, sourced claims, and a 16:9 banner from `x-banner`. Never publishes. |
 
 ## Adding a suite
 

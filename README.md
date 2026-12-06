@@ -17,7 +17,8 @@ This repository is the source of truth for these generic skills. Improvements ar
 
 | Suite | Skills | What it does |
 |---|---|---|
-| `music-video-studio` | 20 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
+| `music-video-studio` | 24 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
+| `writing` | 4 | Written explainers, meaning-preserving revision, and still or short animated banners and thought-leadership articles. |
 | `extract-taste` | 1 | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
 
 Helper scripts that some checks call (cut counting, hair-lock drift, lip-sync and mouth-to-vocal checks, loudness and pause checks, wording lint) live in a separate repository: https://github.com/wetzelit/music-video-studio-helpers . If a helper script is missing, the skill reports that check as NOT RUN, never PASS.
@@ -39,6 +40,10 @@ mkdir -p ~/.agents/skills && cp -R agent-skills/music-video-studio/* ~/.agents/s
 # extract-taste (its own skill folder, not part of the music-video-studio suite)
 mkdir -p ~/.claude/skills && cp -R agent-skills/extract-taste ~/.claude/skills/
 mkdir -p ~/.agents/skills && cp -R agent-skills/extract-taste ~/.agents/skills/
+
+# writing skills
+mkdir -p ~/.claude/skills && cp -R agent-skills/writing/* ~/.claude/skills/
+mkdir -p ~/.agents/skills && cp -R agent-skills/writing/* ~/.agents/skills/
 ```
 
 Where each tool looks. Checked against the tool's own documentation on 2026-12-06, except where marked unverified:
@@ -55,7 +60,7 @@ The format itself is specified at https://agentskills.io/specification (`name` m
 Notes:
 
 1. Restart the tool, or start a new session, if a new skill does not appear. Some tools watch the folder and pick changes up on their own.
-2. Install all twenty `music-video-studio` skills together: the hub skill and the pipeline skills point to each other by name.
+2. Install all twenty-four `music-video-studio` skills together: the hub skill and the pipeline skills point to each other by name.
 3. The skills' `references/` folders travel with them; copy whole skill folders, not only `SKILL.md`.
 
 ### Fallback: paste into your agent's instructions
@@ -70,6 +75,9 @@ Some community catalogs report that Meta's Muse assistant has no official skill-
 
 ## Attribution
 
+- Video cut review: two-reviewer method (contact sheets at 2 frames per second plus two frames per shot, a fault list that grows with every note, a reviewer judging against a reference film, fix and re-review until no high-severity fault is left) adapted from a public thread by Taprooted (@taprooted_), https://x.com/taprooted_/status/2111913439413067809, posted 2026-10-18. License: none stated; method re-expressed, no text copied.
+- First-viewer questions adapted from Tuan Le (@tuanle), 'A Masterclass On The Psychology Behind Addictive Storytelling', https://x.com/tuanle/status/2127094045239566601, posted 2026-11-29. License: none stated; method re-expressed, no text copied.
+- Example format names in `xarticle-pro` (a one-line-truth title, a contrast-pair section, or a labeled-advice close) from William Salim (@WillStrategist), https://x.com/WillStrategist/status/2128369577738547548, posted 2026-12-03. License: none stated; format names only.
 - extract-taste: fork of the `extract-taste` skill from https://github.com/ibelick/skills at commit aa3806d9817883d1c9d7a0a31d14d22d2da06571, MIT, Copyright (c) 2026 Julien Thibeaut. The skill folder keeps the original license notice and a `NOTICE` file.
 - Song master check: adapted from the approach of Doc Mastro, https://x.ai/bot/LfusEYekLTkgno9tTyBA_. The share page at that link shows it as "Doc Mastro by Rich". The bot.store listing that points to the same link names the maker as Creator by Nature (@creatorxnature), version 1, published 2026-10-27. This credit records both and does not treat them as the same person. Approach only; no text was copied, and no license notice was published with the source.
 

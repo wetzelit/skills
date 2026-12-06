@@ -134,7 +134,9 @@ Storyboard audit must pass or fail closed before paid generation. Gates that fai
 
 - times gap or overlap
 - a cut off-beat that is not a declared hit
-- planned pace misses cut-pace floors or budget, or two consecutive sung-line shots under 1.2 s without a slam
+- planned average shot length (excluding holds and title or graphic cards) misses cut-pace floors (slow 5 s, default 2.8 s, bar-cut 3 s, fast 2.2 s) or budget, or two consecutive sung-line shots under 1.2 s without a slam
+- a sung line with the lead on screen has neither a lip-sync shot nor an overlay or graphic carrying the line, or a span of 2 seconds or more has no sung word, planned motion or overlay and is not a marked hold (dead air)
+- a repeated word or short phrase inside 2 seconds is planned as a fresh lip-sync on each repeat
 - hook missing at ~1 s or premise not on screen by 3 s
 - a hook line spans a cut
 - missing or over-cap graphics
@@ -150,6 +152,8 @@ Storyboard audit must pass or fail closed before paid generation. Gates that fai
 - a placeholder
 - status is hold and the board plans render or spend
 - look is TBD or has no user pick (look probe first; the test clip is a paid clip, so it is shot in the picked look; the probe never opens spend by itself)
+- design-components has no user confirmation on record and the board plans any generation
+- a full-run step has no user-approved test clip on record (test first)
 - wrong figure count or formation
 - positions not from structure_source (where the formation positions come from: a Blender scene or a measured reference frame)
 - a formation shot from text only, with no depth or outline pass

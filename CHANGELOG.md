@@ -2,6 +2,17 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.3.0] - 2026-12-06
+
+### Added
+- Four Music Video Studio skills under `agent-skills/music-video-studio/`: `ai-dance-choreography`, `figure-realism-gate` (the same figure-realism checks as in `video-lock-sheet`, as their own skill), `storyboard-audit`, and `video-cut-review` (adapted, credited independent-review method, with `scripts/contact_sheets.py`).
+- A writing suite under `agent-skills/writing/`: `explainer`, `meaning-preserving-revision`, `x-banner`, and `xarticle-pro`.
+- README skill counts updated from 20 to 24 for the Music Video Studio set (top-level skills table, the install note, and the suite intro in `agent-skills/README.md`), and a writing row added to the top-level table. Install commands for `agent-skills/writing/` were added beside the existing Music Video Studio and extract-taste copy commands.
+
+### Notes
+- `video-cut-review` is adapted, credited work: two-reviewer method from Taprooted (@taprooted_), https://x.com/taprooted_/status/2111913439413067809, posted 2026-10-18; first-viewer questions from Tuan Le (@tuanle), 'A Masterclass On The Psychology Behind Addictive Storytelling', https://x.com/tuanle/status/2127094045239566601, posted 2026-11-29. License: none stated; methods re-expressed, no text copied.
+- Example format names in `xarticle-pro` from William Salim (@WillStrategist), https://x.com/WillStrategist/status/2128369577738547548, posted 2026-12-03. License: none stated; format names only.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added
