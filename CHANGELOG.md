@@ -2,6 +2,23 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.4.0] - 2026-12-06
+
+### Added
+- Two writing skills under `agent-skills/writing/`: `brutal-message-editor` and `x-post-morning-review`. The writing suite count in the top-level README and in `agent-skills/README.md` goes from 4 to 6.
+- A quality-gates suite under `agent-skills/quality-gates/`: `idea-kill-test`, `cite-or-unknown`, `grill-me-pass`, and `reference-diff-gate`.
+- An ops suite under `agent-skills/ops/`: `project-mission-planning`, `meeting-prep-card`, `long-run-task-brief`, `retail-stock-check`, `donation-pickup`, and `travel-same-constraint-compare`.
+- A research suite under `agent-skills/research/`: `general-online-research`, `web-extraction-order`, `official-index-watch`, `account-media-rundown`, and `dropped-video-link`.
+- README install commands for `agent-skills/quality-gates/`, `agent-skills/ops/`, and `agent-skills/research/` were added beside the existing Music Video Studio, writing, and extract-taste copy commands.
+
+### Notes
+- `x-post-morning-review` is adapted, credited work: read-only review method from the public "X Success Coach" template pitch by Tyler (@nahjuin), https://botshelf.dev/templates/5f4d61cbff79/, share date 2026-11-04. License: none stated; method re-expressed, no text copied.
+- `idea-kill-test` is adapted, credited work: from the public description of Hiten Shah's "Product Idea Stress Test", https://x.ai/bot/marketplace/bots/product-idea-stress-test, checked 2026-12-06. License: none stated; method re-expressed, no text copied.
+- `cite-or-unknown` is adapted, credited work: from the public description of Anoop Baliga's "Company Docs Q&A", https://x.ai/bot/marketplace/bots/company-docs-q-a, checked 2026-12-06. License: none stated; method re-expressed, no text copied.
+- `travel-same-constraint-compare` is adapted, credited work: from Arthur MacWaters's (@ArthurMacwaters) public Travel Specialist pitch, https://botshelf.dev/templates/ed61d90e727a/, share date 2026-09-26. License: none stated; method re-expressed, no text copied.
+- `brutal-message-editor` is adapted, credited work: ask-first, deadline-second method from the 'Brutal Message Editor' workflow listed on Muse at Work, https://museatwork.app/#w=daafa618-d85f-49fc-a431-615b70cf7923 (author and version not shown publicly; checked 2026-12-06). License: none stated; method re-expressed, no text copied.
+- `long-run-task-brief` is adapted, credited work: six-part long-run control method from Michael Fenech (@Michael_Fenech_), https://x.com/Michael_Fenech_/status/2105333604939108362, posted 2026-09-30. License: none stated; method re-expressed, no text copied. Small units: idea from Lauren Tan's talk (2026-10-10; public link not found). License: none stated; method re-expressed, no text copied. Phased scans: idea cue from the Claude Platform release notes, 2026-10-09, https://platform.claude.com/docs/en/release-notes/overview#october-9-2026 ("A workflow is a program that runs many agents in phases and combines their results"). The four phases, worker cap, and stop rule in this skill are this skill's own choices, not from Anthropic.
+
 ## [1.3.0] - 2026-12-06
 
 ### Added

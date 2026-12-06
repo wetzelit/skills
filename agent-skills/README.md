@@ -45,7 +45,7 @@ One skill, forked from https://github.com/ibelick/skills at commit aa3806d981788
 
 ## writing
 
-Four writing skills (`x-banner` uses `video-edit-check` for video finishing).
+Six writing skills (`x-banner` uses `video-edit-check` for video finishing).
 
 | Skill | What it does |
 |---|---|
@@ -53,6 +53,44 @@ Four writing skills (`x-banner` uses `video-edit-check` for video finishing).
 | [`meaning-preserving-revision`](writing/meaning-preserving-revision/SKILL.md) | Revises a draft the user wrote for structure and clarity, keeping meaning, facts and voice, and returns a fact-lock check. Never sends. |
 | [`x-banner`](writing/x-banner/SKILL.md) | Still and short animated banners for posts and articles, in 16:9 and 9:16, with exact requested text as a code overlay. Never posts. |
 | [`xarticle-pro`](writing/xarticle-pro/SKILL.md) | Thought-leadership article with a topic-overlap check before drafting, sourced claims, and a 16:9 banner from `x-banner`. Never publishes. |
+| [`brutal-message-editor`](writing/brutal-message-editor/SKILL.md) | Cuts an outbound draft to the shortest wording that still earns a clear yes: ask first, deadline second, draft only. Never sends. |
+| [`x-post-morning-review`](writing/x-post-morning-review/SKILL.md) | Read-only review of how the user's posts on X from the previous calendar day performed, plus what worked and optional draft ideas. Never posts. |
+
+## quality-gates
+
+Four quality-gate skills.
+
+| Skill | What it does |
+|---|---|
+| [`idea-kill-test`](quality-gates/idea-kill-test/SKILL.md) | Stress-tests a list of ideas before work starts: what has to be true, evidence for and against, the killer assumption, the cheapest test, and a keep, test-first, or drop verdict. |
+| [`cite-or-unknown`](quality-gates/cite-or-unknown/SKILL.md) | Checks each claim against the primary source first, cites the source and its date, and marks anything unsupported as unknown or stale. Never guesses. |
+| [`grill-me-pass`](quality-gates/grill-me-pass/SKILL.md) | Devil's-advocate review of a plan, report, decision, or draft by a fresh challenger with no shared context. Does not create a new agent just for this review. |
+| [`reference-diff-gate`](quality-gates/reference-diff-gate/SKILL.md) | Diffs a draft against a locked reference format (field order, exact strings, settings, banned values, word-repeat limits) and returns PASS or FAIL per check. |
+
+## ops
+
+Six operations skills.
+
+| Skill | What it does |
+|---|---|
+| [`project-mission-planning`](ops/project-mission-planning/SKILL.md) | Prepares or reviews a project plan, with assumptions labelled, without authorizing execution. |
+| [`meeting-prep-card`](ops/meeting-prep-card/SKILL.md) | Just-in-time meeting card (who, goal, three talking points, do-nots, open promises) when a meeting is 15 to 35 minutes out, or when the user asks for one. |
+| [`long-run-task-brief`](ops/long-run-task-brief/SKILL.md) | Locks six rules (checkpoints, parkable questions, safe defaults, stop, escalate, and no-reply behavior) before a job that may run for hours, and splits large scans into checkpointed phases. |
+| [`retail-stock-check`](ops/retail-stock-check/SKILL.md) | Read-only price and stock check at one or more retailers, with links. Never buys. |
+| [`donation-pickup`](ops/donation-pickup/SKILL.md) | Guest booking for a free home donation pickup, with no invented personal data. The Salvation Army site is the worked example, not a hard requirement. |
+| [`travel-same-constraint-compare`](ops/travel-same-constraint-compare/SKILL.md) | Ranks trip options under locked dates, party, budget, and hard constraints, with working links. Draft only; never books. |
+
+## research
+
+Five research skills.
+
+| Skill | What it does |
+|---|---|
+| [`general-online-research`](research/general-online-research/SKILL.md) | Frames, searches, and cites an exact research question, nothing wider, with fixed likelihood words and a stop rule. |
+| [`web-extraction-order`](research/web-extraction-order/SKILL.md) | Cheapest-first order for pulling complete, accurate data from a website, then verifies the result and reports the method used. |
+| [`official-index-watch`](research/official-index-watch/SKILL.md) | Official United States (US) equity index addition and deletion notices only, plus an optional revenue-growth screen. Informational; no trading advice. |
+| [`account-media-rundown`](research/account-media-rundown/SKILL.md) | Weekly new-only public-source rundown on one named account, with takeaways and a buying-signal flag. Public sources only. |
+| [`dropped-video-link`](research/dropped-video-link/SKILL.md) | Key points from a video link, sourced only from the video itself, with timestamps. |
 
 ## Adding a suite
 
