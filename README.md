@@ -1,0 +1,72 @@
+# skills
+
+A growing collection of reusable skills for AI (artificial intelligence) agents, written in the open Agent Skills format (a folder with a `SKILL.md` file: YAML (a plain-text data format) frontmatter with `name` and `description`, then Markdown instructions). Vendor-neutral and platform-neutral, so the same files work in any agent tool that reads `SKILL.md`.
+
+- `agent-skills/` holds the skills. Other kinds of reusable material can sit beside it later.
+- `agent-skills/README.md` is the skills index.
+- `templates/SKILL.template.md` is the starting point for a new skill.
+- `scripts/check.py` validates every skill (run `python3 scripts/check.py`). Install PyYAML with `pip install pyyaml` so the checker can fully validate YAML frontmatter; if it is missing, the checker prints a warning and uses a limited fallback parser.
+- `ci/check.yml` is the GitHub Actions workflow that runs the check on push and pull request (copy it to `.github/workflows/check.yml` to turn it on).
+- `CONTRIBUTING.md` explains how to add a skill.
+
+## Source of truth
+
+This repository is the source of truth for these generic skills. Improvements are committed here first. Installed copies are synced from this repository. Skills that hold personal or install-specific details stay out of this public repository.
+
+## Skills
+
+| Suite | Skills | What it does |
+|---|---|---|
+| `music-video-studio` | 12 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
+
+Helper scripts that some checks call (cut counting, hair-lock drift, lip-sync and mouth-to-vocal checks, loudness and pause checks, wording lint) live in a separate repository: https://github.com/wetzelit/music-video-studio-helpers . If a helper script is missing, the skill reports that check as NOT RUN, never PASS.
+
+## Install
+
+Each skill is one folder containing `SKILL.md`. Copy the skill folders (the folders that hold `SKILL.md`, not the suite folder around them) into the folder your agent tool reads.
+
+```bash
+git clone https://github.com/wetzelit/skills.git
+cd skills
+
+# Claude Code, all your projects (use .claude/skills inside a repository for one project)
+mkdir -p ~/.claude/skills && cp -R agent-skills/music-video-studio/* ~/.claude/skills/
+
+# Cursor and Codex, all your projects
+mkdir -p ~/.agents/skills && cp -R agent-skills/music-video-studio/* ~/.agents/skills/
+```
+
+Where each tool looks. Checked against the tool's own documentation on 2026-12-06, except where marked unverified:
+
+| Tool | Personal folder (all projects) | Project folder | Status |
+|---|---|---|---|
+| Claude Code | `~/.claude/skills/<skill>/SKILL.md` | `.claude/skills/<skill>/SKILL.md` | Verified in Claude Code's skills documentation (https://code.claude.com/docs/en/skills) |
+| Cursor | `~/.agents/skills/` or `~/.cursor/skills/` | `.agents/skills/` or `.cursor/skills/` | Verified in Cursor's skills documentation (https://cursor.com/docs/skills). Cursor also loads `.claude/skills/`, `.codex/skills/`, `~/.claude/skills/` and `~/.codex/skills/` for compatibility: verified in the same documentation |
+| Codex (OpenAI) | `~/.agents/skills/` | `.agents/skills/` (scanned from the working folder up to the repository root) | Verified in OpenAI's Codex skills documentation (https://developers.openai.com/codex/skills) |
+| GitHub Copilot, Gemini CLI (command-line interface), Google Antigravity and others | Varies by tool | Varies by tool | Unverified. Third-party guides say they read the same format; check each tool's own documentation for its folder |
+
+The format itself is specified at https://agentskills.io/specification (`name` must match the folder name; `description` is at most 1024 characters).
+
+Notes:
+
+1. Restart the tool, or start a new session, if a new skill does not appear. Some tools watch the folder and pick changes up on their own.
+2. Install all twelve `music-video-studio` skills together: the hub skill and the pipeline skills point to each other by name.
+3. The skills' `references/` folders travel with them; copy whole skill folders, not only `SKILL.md`.
+
+### Fallback: paste into your agent's instructions
+
+If your tool does not read skill folders:
+
+1. Open `agent-skills/music-video-studio/music-video-studio/SKILL.md` (the hub) and paste its text into your agent's custom instructions, project instructions or first message.
+2. Add the pipeline or check skill that matches the job (for example `music-video-pipeline/SKILL.md`), plus `video-lock-sheet` and `video-edit-check` for any job that makes video.
+3. Ask the agent to follow those instructions whenever you ask for a video. Paste `references/getting-started.md` for the first conversation.
+
+Some community catalogs report that Meta's Muse assistant has no official skill-install flow and that pasting a `SKILL.md` into a chat and asking it to remember the skill is the usual route. That claim comes from third-party catalogs and is unverified against Meta's own documentation.
+
+## Attribution
+
+- Song master check: adapted from the approach of Doc Mastro, https://x.ai/bot/LfusEYekLTkgno9tTyBA_. The share page at that link shows it as "Doc Mastro by Rich". The bot.store listing that points to the same link names the maker as Creator by Nature (@creatorxnature), version 1, published 2026-10-27. This credit records both and does not treat them as the same person. Approach only; no text was copied, and no license notice was published with the source.
+
+## License
+
+MIT. See `LICENSE`.
