@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.4.1] - 2026-12-07
+
+### Changed
+- `music-video-studio` hub description now opens with the trigger phrase "Use when / Read first on any video job" so routers can match it.
+
 ## [1.4.0] - 2026-12-06
 
 ### Added

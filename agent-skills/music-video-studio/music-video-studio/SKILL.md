@@ -1,6 +1,6 @@
 ---
 name: music-video-studio
-description: "Hub for planning and making music videos, cinematic topic videos, narrated explainers, and edits of existing footage with AI (artificial intelligence) tools. Holds the house rules (test clip first, no text over faces, warm expressive characters, figure realism, never post without a yes, minimal vendors, no real likenesses), the spend rule, the reference-match sample gate, the ear-check list, take naming, and the checker. Use first on any video job, then follow its route to the pipeline and check skills."
+description: "Use when / Read first on any video job: planning and making music videos, cinematic topic videos, narrated explainers, and edits of existing footage with AI (artificial intelligence) tools. Holds the house rules (test clip first, no text over faces, warm expressive characters, figure realism, never post without a yes, minimal vendors, no real likenesses), the spend rule, the reference-match sample gate, the ear-check list, take naming, and the checker. Then follow its route to the pipeline and check skills."
 license: MIT
 metadata:
   suite: music-video-studio
