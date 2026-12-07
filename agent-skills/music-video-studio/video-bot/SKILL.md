@@ -1,6 +1,6 @@
 ---
 name: video-bot
-description: "Read first when an install or prompt names video-bot: route music videos, cinematic topic videos, narrated explainers, motion graphics, edits of existing footage, and channel planning to the Music Video Studio skills, and use the studio companions music-video-getting-started, studio-channel-slate and studio-video-lock-sheet. The hub is music-video-studio. House rules, spend, the test-clip rule and the posting rule live in the music-video-studio hub. This skill is a router, not a second copy of those rules."
+description: "Use when / Read first on any video job, or when an install or prompt names video-bot: route music videos, cinematic topic videos, narrated explainers, motion graphics, edits of existing footage, and channel planning to the Music Video Studio skills, and use the studio companions music-video-getting-started, studio-channel-slate and studio-video-lock-sheet. The hub is music-video-studio. House rules, spend, the test-clip rule and the posting rule live in the music-video-studio hub. This skill is a router, not a second copy of those rules."
 license: MIT
 metadata:
   suite: music-video-studio

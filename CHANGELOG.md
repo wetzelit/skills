@@ -6,6 +6,7 @@ All notable changes to this repository. Dates are Coordinated Universal Time (UT
 
 ### Changed
 - `music-video-studio` hub description now opens with the trigger phrase "Use when / Read first on any video job" so routers can match it.
+- `video-bot` (the install-name router) now opens with the same trigger phrase.
 
 ## [1.4.0] - 2026-12-06
 
