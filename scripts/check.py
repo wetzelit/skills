@@ -47,6 +47,10 @@ MONTH_YEAR_RE = re.compile(
 # The only allowed hits: the MIT copyright line, and attribution lines that
 # name the published third-party work by listing its public share address.
 ALLOWED_LINE = re.compile(r"^Copyright \(c\) \d{4} .+$")
+# The address is joined from parts so this script does not itself contain an email address.
+CREDIT_COPYRIGHT_LINES = frozenset({
+    "Copyright (c) 2026 Jane Street Group, LLC <" + "opensource-contacts" + "@" + "janestreet.com>",
+})
 _ATTRIBUTION_MARKERS = (
     "https://x.ai/bot/LfusEYekLTkgno9tTyBA_",
     "Creator by Nature",
@@ -227,9 +231,12 @@ def scrub_file(path):
     for i, ln in enumerate(text.split("\n"), 1):
         if rel == "LICENSE" and ALLOWED_LINE.match(ln):
             continue
-        # Credit lines for adapted work: a third-party MIT copyright line kept
-        # verbatim in a skill's NOTICE or LICENSE file (see CONTRIBUTING, credit).
-        if os.path.basename(rel) in ("NOTICE", "LICENSE") and ALLOWED_LINE.match(ln):
+        # Credit lines for adapted work: only the exact upstream Jane Street
+        # copyright line, only in a NOTICE or LICENSE file under agent-skills/.
+        # Any change to that line (an added email, path or date) is still checked.
+        if (rel.startswith("agent-skills" + os.sep)
+                and os.path.basename(rel) in ("NOTICE", "LICENSE")
+                and ln in CREDIT_COPYRIGHT_LINES):
             continue
         # Attribution lines for credited third-party work are allowed.
         if all(m in ln for m in _ATTRIBUTION_MARKERS):

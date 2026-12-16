@@ -5,10 +5,10 @@ All notable changes to this repository. Dates are Coordinated Universal Time (UT
 ## [1.5.0] - 2026-12-16
 
 ### Added
-- `explainer` gains an optional quiz mode, version 1.1.0. It starts only when the user asks to be quizzed, taught, drilled or tested on a topic. It splits the topic into parts, runs a short diagnostic, keeps a progress map with levels 0 to 5, asks one question at a time and gives hints before the answer, re-checks earlier parts without warning, ends with a mixed final assessment, and can print a progress block to resume in a later session. Plain explanation requests follow the existing steps unchanged. The description adds the quiz triggers.
+- `explainer` gains an optional quiz mode, version 1.1.0. It starts only when the user asks to be quizzed, taught, drilled or tested on a topic. It splits the topic into parts, runs a short diagnostic, keeps a progress map with levels 0 to 5, asks one question at a time and gives hints before the answer, re-checks earlier parts without warning, ends with a mixed final assessment, and can print a progress block to resume in a later session. Plain explanation requests follow the existing steps unchanged. The description names the triggers 'quiz me', 'teach me', 'drill me', 'test me' and 'tutor me'. A saved block with a part level outside 0 to 5, such as 7/5, is rejected on resume, and 'resume' with no block asks for the block.
 
 ### Changed
-- `scripts/check.py`: a third-party MIT copyright line kept word for word in a skill's `NOTICE` or `LICENSE` file is allowed by the privacy scrub, as a credit line for adapted work. Other email addresses in those files are still flagged.
+- `scripts/check.py`: the privacy scrub allows one exact line, the upstream Jane Street copyright line `Copyright (c) 2026 Jane Street Group, LLC <...>` (address as published upstream), and only when it is in a `NOTICE` or `LICENSE` file under `agent-skills/`. The same line anywhere else, or that line with anything added to it (an email, path or date), is still flagged. Checked with 12 bypass attempts in a scratch copy under /tmp: all behaved as intended.
 
 ### Notes
 - The `explainer` quiz mode is adapted, credited work: the teaching method of the socratic-tutor skill by Jane Street Group, LLC, https://github.com/janestreet/agent_skills/tree/master/socratic-tutor, commit 7c6715c29548a3b39d4a9545c698ee4fd17a7213. License: MIT. Method re-expressed, no text copied. Credit and the original license notice are in `agent-skills/writing/explainer/NOTICE`.

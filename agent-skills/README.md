@@ -49,7 +49,7 @@ Six writing skills (`x-banner` uses `video-edit-check` for video finishing).
 
 | Skill | What it does |
 |---|---|
-| [`explainer`](writing/explainer/SKILL.md) | Mechanism-first written explainer at a chosen reader level (sixth grade, ninth grade, adult non-specialist, or expert), plus an optional quiz mode ("quiz me", "teach me", "drill me", "test me") that teaches by asking questions. Not for a narrated explainer video. |
+| [`explainer`](writing/explainer/SKILL.md) | Mechanism-first written explainer at a chosen reader level (sixth grade, ninth grade, adult non-specialist, or expert), plus an optional quiz mode ("quiz me", "teach me", "drill me", "test me", "tutor me") that teaches by asking questions. Not for a narrated explainer video. |
 | [`meaning-preserving-revision`](writing/meaning-preserving-revision/SKILL.md) | Revises a draft the user wrote for structure and clarity, keeping meaning, facts and voice, and returns a fact-lock check. Never sends. |
 | [`x-banner`](writing/x-banner/SKILL.md) | Still and short animated banners for posts and articles, in 16:9 and 9:16, with exact requested text as a code overlay. Never posts. |
 | [`xarticle-pro`](writing/xarticle-pro/SKILL.md) | Thought-leadership article with a topic-overlap check before drafting, sourced claims, and a 16:9 banner from `x-banner`. Never publishes. |

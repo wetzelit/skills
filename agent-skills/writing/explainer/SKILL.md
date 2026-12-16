@@ -1,6 +1,6 @@
 ---
 name: explainer
-description: "Use when explaining how something works from first principles (technology, space, science, markets, a post, or a document) at a chosen reader level: sixth grade, ninth grade, adult non-specialist, or expert. The reader wants the mechanism, not a recap. Also use for 'quiz me', 'teach me', 'drill me' or 'test me' on a topic: an optional quiz mode that teaches by asking questions, tracks progress per part, and can save and resume. Not for a narrated explainer video (use explainer-video-pipeline)."
+description: "Use when explaining how something works from first principles (technology, space, science, markets, a post, or a document) at a chosen reader level: sixth grade, ninth grade, adult non-specialist, or expert. The reader wants the mechanism, not a recap. Also use for 'quiz me', 'teach me', 'drill me' or 'test me' on a topic, or 'tutor me': an optional quiz mode in this explainer skill that teaches by asking questions, tracks progress per part, and can save and resume. Use it for 'test me', 'test me on a topic' and 'test my knowledge'. Not for a narrated explainer video (use explainer-video-pipeline)."
 license: MIT
 metadata:
   suite: writing
@@ -40,7 +40,7 @@ metadata:
 
 Quiz mode is off unless the user asks for it. Start it only when the user asks to be quizzed, taught, drilled or tested on a topic ('quiz me', 'teach me', 'drill me', 'test me', "tutor me", "help me master"). Any other request, including "explain X", "what is X" and "how does X work", follows the core steps above exactly as written and never starts a quiz. If the request could mean either, ask one short question first ("Do you want a quick explanation, or should I quiz you on it?") and wait for the answer.
 
-The method is adapted from Jane Street's socratic-tutor skill: teaching by asking questions, with a diagnostic, a progress map, spaced re-checks and a final assessment. Credit and the license notice are in the `NOTICE` file beside this skill.
+The method is adapted from Jane Street's socratic-tutor skill: teaching by asking questions, with a diagnostic, a progress map, spaced re-checks and a final assessment. Credit: quiz mode is adapted from the socratic-tutor skill by Jane Street Group, LLC, https://github.com/janestreet/agent_skills/tree/master/socratic-tutor, commit 7c6715c, MIT License. The full license notice is in the `NOTICE` file next to this SKILL.md.
 
 ### Inputs
 - The topic, and any source material the user gives (a page, a document, a link).
@@ -117,6 +117,8 @@ final assessment: <not started | in progress | passed>
 - Saving prints the block in the chat. Filing it anywhere else happens only if the learner asks.
 - When the learner says "resume" and gives a block, restore the topic, reader level, target, parts, levels and notes, show the map, and continue from "next". Do not repeat the diagnostic.
 - If the block is incomplete, damaged or not a quiz progress block, say which lines are missing or unreadable, and offer to start a new diagnostic for that topic. Never guess missing levels.
+- Check every value before restoring. A part level must be a whole number from 0 to 5, and the target must be 4 or 5. A level outside that range, such as 7/5 or -1, or one that is not a whole number, makes the block invalid: name the bad value, do not clamp it or restore any part of the block, and offer to start a new diagnostic for that topic.
+- If the learner says "resume" without giving a saved block, ask them to paste the block. If they do not have it, offer to start a new diagnostic for the topic. Do not rebuild progress from memory.
 
 ### Error recovery (quiz mode)
 | Failure | Fix |
@@ -124,7 +126,8 @@ final assessment: <not started | in progress | passed>
 | The request is unclear between explaining and quizzing | Ask one short question; do not start the quiz until the learner chooses |
 | The learner asks for the answer or says "just tell me" | Answer the current question only, then continue with a new question on the same idea |
 | The learner is stuck after 2 to 3 tries | Explain the idea in a few sentences, then re-test it from a different angle |
-| A resume block is missing lines or unreadable | Name what is missing; offer a fresh diagnostic instead of guessing levels |
+| A resume block is missing lines, unreadable, or has a level outside 0 to 5 (such as 7/5) | Name what is missing or invalid; do not clamp or guess; offer a fresh diagnostic |
+| "resume" with no saved block | Ask the learner to paste the block; if they have none, offer a fresh diagnostic |
 | The learner wants to stop mid-session | Show the map and offer the saved progress block |
 | A fact needed for a question or explanation cannot be checked | Say it is unverified; do not build a question on an unchecked claim |
 
