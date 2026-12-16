@@ -1,10 +1,10 @@
 ---
 name: explainer
-description: "Use when explaining how something works from first principles (technology, space, science, markets, a post, or a document) at a chosen reader level: sixth grade, ninth grade, adult non-specialist, or expert. The reader wants the mechanism, not a recap. Not for a narrated explainer video (use explainer-video-pipeline)."
+description: "Use when explaining how something works from first principles (technology, space, science, markets, a post, or a document) at a chosen reader level: sixth grade, ninth grade, adult non-specialist, or expert. The reader wants the mechanism, not a recap. Also use for 'quiz me', 'teach me', 'drill me' or 'test me' on a topic: an optional quiz mode that teaches by asking questions, tracks progress per part, and can save and resume. Not for a narrated explainer video (use explainer-video-pipeline)."
 license: MIT
 metadata:
   suite: writing
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Explainer
@@ -18,6 +18,7 @@ metadata:
 ## When to use this skill
 
 - Use when the user wants a written explanation of how one thing works, at a stated reader level.
+- Use the optional quiz mode (below) only when the user asks to be quizzed, taught, drilled or tested on a topic.
 - Not for a narrated, researched explainer video built end to end (use `explainer-video-pipeline`).
 - Do not invent numbers, quotes, or physics.
 
@@ -34,6 +35,98 @@ metadata:
 9. Add the level's check questions with answers, then the go-deeper paragraph.
 10. Run the level gate (below) before you deliver. Fix and re-run until it passes. After three rewrites that still fail, deliver the best version with the failing score named in the scores line; do not loop.
 11. After delivering, if the user named a notes location, save the explanation there. Ask only if where it goes is unclear. Saving a copy is not publishing.
+
+## Optional quiz mode
+
+Quiz mode is off unless the user asks for it. Start it only when the user asks to be quizzed, taught, drilled or tested on a topic ('quiz me', 'teach me', 'drill me', 'test me', "tutor me", "help me master"). Any other request, including "explain X", "what is X" and "how does X work", follows the core steps above exactly as written and never starts a quiz. If the request could mean either, ask one short question first ("Do you want a quick explanation, or should I quiz you on it?") and wait for the answer.
+
+The method is adapted from Jane Street's socratic-tutor skill: teaching by asking questions, with a diagnostic, a progress map, spaced re-checks and a final assessment. Credit and the license notice are in the `NOTICE` file beside this skill.
+
+### Inputs
+- The topic, and any source material the user gives (a page, a document, a link).
+- The reader level, if given. If none is given, use adult non-specialist.
+- For a resume: the saved progress block from an earlier session.
+
+### Start: parts and diagnostic
+1. Split the topic into 4 to 10 parts, each a concrete thing the learner should be able to do. Use fewer parts for a narrow topic. For a broad topic, group the parts and work through one group at a time.
+2. Tell the learner you will begin with a few questions, one at a time, to see what they already know.
+3. Ask 3 to 5 diagnostic questions, one per message, ranging from easy to hard, spread across the parts. Do not teach during the diagnostic.
+4. Set each part's starting level from the diagnostic. Show the progress map and suggest where to start. The learner can choose a different part.
+
+### Progress map (levels 0 to 5)
+| Level | Meaning |
+| --- | --- |
+| 0 | Has not met it |
+| 1 | Has heard of it |
+| 2 | Can follow an explanation |
+| 3 | Can do it with help |
+| 4 | Can do it alone |
+| 5 | Can teach it and handle edge cases |
+
+Show the map as a short text table after any level change and whenever the learner asks for progress:
+
+```
+Topic: <topic>                     target: 4/5
+Part                          Level
+1. <part>                     3/5   <- current
+2. <part>                     1/5
+3. <part>                     4/5
+```
+
+Keep the map in the conversation. Nothing is written to a file or notes unless the learner asks.
+
+### Question loop (repeat for each part)
+- Ask one question, then end the message. Do not add a hint, a sample answer or teaching text after the question.
+- Favor questions that ask the learner to predict an outcome, explain why, find the mistake in a believable but wrong claim, apply the idea to a new case, or connect two ideas.
+- If the answer is wrong or only partly right, do not give the answer. Reply with a hint or a narrower question that points to the gap or contradiction in their reasoning. Give another hint on the next miss. Only after 2 to 3 failed tries on the same idea, explain it in a few sentences, then ask about the same idea again from a different angle.
+- If the answer is right, sometimes ask the learner to defend it ("Are you sure? What happens if ...?").
+- Give a short explanation, a few sentences, only to introduce new material the learner could not work out alone, then return to questions. Explanations follow this skill's level rules: the mechanism first, checked facts, no invented numbers.
+- Where the learner can produce something (code, a calculation, a written answer), ask for the real output and judge that, not a description of it.
+- Commands the learner can use at any time: "show progress" shows the map; "harder" or "easier" changes the difficulty; "just tell me" gives the answer to the current question only, then the quiz continues.
+
+### Scoring
+- Raise a part's level only when the learner shows it on 2 or more separate checks, and at least one of them is recall that does not come straight after being told the answer.
+- A vague or partly right answer does not count as right. Ask a follow-up until it is clear whether the learner understands. Do not credit an insight the learner did not state.
+- Do not praise a weak answer. Say plainly what is missing and ask the next question.
+
+### Spaced re-checks
+- Every few questions, re-check a part the learner passed earlier, without saying that it is a re-check.
+- If the learner misses a re-check, lower that part by one level and return to it before moving on.
+
+### Finish: mixed final assessment
+- The quiz ends when every part is at level 4 or higher, or at level 5 if the learner asked for full mastery.
+- Then run a mixed final assessment: at least one question per part, plus one problem that combines several parts. Ask these one at a time, with the same hint rules.
+- If the learner passes, show the final map and name the weakest parts. If not, go back to the question loop on the parts that fell short.
+- Offer the saved progress block (below) at the end of a session.
+
+### Save and resume
+- When the learner says "save progress" (or at the end of a session), print one fenced block they can copy:
+
+```
+Quiz progress v1
+topic: <topic>
+level: <reader level>
+target: <4 or 5>
+parts:
+- <part> | <level 0-5> | <short note on mistakes or gaps>
+covered: <what has been taught or asked so far>
+next: <part and question type to continue with>
+final assessment: <not started | in progress | passed>
+```
+
+- Saving prints the block in the chat. Filing it anywhere else happens only if the learner asks.
+- When the learner says "resume" and gives a block, restore the topic, reader level, target, parts, levels and notes, show the map, and continue from "next". Do not repeat the diagnostic.
+- If the block is incomplete, damaged or not a quiz progress block, say which lines are missing or unreadable, and offer to start a new diagnostic for that topic. Never guess missing levels.
+
+### Error recovery (quiz mode)
+| Failure | Fix |
+| --- | --- |
+| The request is unclear between explaining and quizzing | Ask one short question; do not start the quiz until the learner chooses |
+| The learner asks for the answer or says "just tell me" | Answer the current question only, then continue with a new question on the same idea |
+| The learner is stuck after 2 to 3 tries | Explain the idea in a few sentences, then re-test it from a different angle |
+| A resume block is missing lines or unreadable | Name what is missing; offer a fresh diagnostic instead of guessing levels |
+| The learner wants to stop mid-session | Show the map and offer the saved progress block |
+| A fact needed for a question or explanation cannot be checked | Say it is unverified; do not build a question on an unchecked claim |
 
 ## Level picker
 

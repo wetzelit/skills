@@ -227,6 +227,10 @@ def scrub_file(path):
     for i, ln in enumerate(text.split("\n"), 1):
         if rel == "LICENSE" and ALLOWED_LINE.match(ln):
             continue
+        # Credit lines for adapted work: a third-party MIT copyright line kept
+        # verbatim in a skill's NOTICE or LICENSE file (see CONTRIBUTING, credit).
+        if os.path.basename(rel) in ("NOTICE", "LICENSE") and ALLOWED_LINE.match(ln):
+            continue
         # Attribution lines for credited third-party work are allowed.
         if all(m in ln for m in _ATTRIBUTION_MARKERS):
             continue
