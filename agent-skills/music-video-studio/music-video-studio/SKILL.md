@@ -4,7 +4,7 @@ description: "Use when / Read first on any video job: planning and making music 
 license: MIT
 metadata:
   suite: music-video-studio
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Music Video Studio (hub)
@@ -111,6 +111,20 @@ For every music video and any piece with a singing or speaking character, after 
 2. Build a 15–20 s sample on the real master vocal, lip-synced to the actual sung words with lip_sync (pilot one window first), kinetic overlays timed word by word, and the reference's pacing, on a stretch that holds a hook line — or, if lip_sync is none, closed-mouth motion with the sung line as on-screen text kept off faces, timed word by word, and say plainly the finished video will not be lip-synced.
 3. Show the sample next to matching reference frames (full size), the batch cost estimate, and the lip_sync model (or "none").
 4. The user approves the sample before the batch runs — no yes, no batch spend; if it misses the reference, fix and re-show; don't scale a miss.
+
+## Reference-match check (after a piece is built from a reference)
+
+Run this after a prop, set piece or shot is generated or rebuilt from a reference (the test clip and batch generation), and before the edit and review checks. Skip it when nothing in the job was built from a reference.
+
+1. **Pair.** For each rebuilt prop, set piece or shot, take its clearest frame and its source reference frame (from the lock sheet references or the shot-by-shot breakdown). Put the two side by side at the same size on one labelled sheet, in `reference-match/` under the project folder.
+2. **Score** each pair 0 to 3 on four lines: shape and proportions; layout and placement; color and light; details (textures, markings, small objects). Pass bar: every line 2 or higher, and 10 or more of 12 in total.
+3. **Optional pre-check.** A decision model may score each line on each side-by-side sheet (range 0 to 3, pass at 2 or higher). It only points at misses. A fresh checker that did not make the piece confirms the scores. If the pre-check cannot run, record NOT RUN with the reason in the run log, do not switch to another model, and let the fresh checker score the pairs against the same bar.
+4. **Misses** (any line under 2, or under 10 of 12) go back to the maker with the lowest line named, are regenerated, and are checked again. At most 3 rounds; after that, show the piece to the user only with the open gap named, and never call it passed. Regeneration spend stays inside the approved batch estimate.
+5. **Log** each pair's sheet path, four scores, total, rounds and PASS or FAIL in the project run log.
+
+Not the same as `reference-diff-gate`, which diffs text and format deliverables against a locked spec, not pictures, or `video-cut-review`, which judges the assembled cut later. This check never replaces either. The reference-match sample gate above stays the approval before batch spend; this check scores each piece on its own.
+
+Idea: @echtzeittokyo's AI (artificial intelligence) rebuild of a film apartment set, which compares each prop with its reference ([X post](https://x.com/echtzeittokyo/status/2132880266549174458)). Idea only; nothing from it is installed.
 
 ## Ear-check list (every song take, video, or audio cut handed to the user)
 
