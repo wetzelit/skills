@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.6.0] - 2026-12-17
+
+### Changed
+- `music-video-studio` hub gains a reference-match check, version 1.1.0, placed after the reference-match sample gate. After a prop, set piece or shot is generated or rebuilt from a reference, its frame is put side by side with the source reference frame and scored 0 to 3 on shape and proportions, layout and placement, color and light, and details. It passes only when every line is 2 or higher and the total is 10 or more of 12. Misses are regenerated and checked again, at most 3 rounds, and regeneration spend stays inside the approved batch estimate. Idea only: @echtzeittokyo's X post, https://x.com/echtzeittokyo/status/2132880266549174458; nothing from it is installed.
+
 ## [1.5.0] - 2026-12-16
 
 ### Added
