@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.7.0] - 2026-12-18
+
+### Added
+- `sunday-onenote-notebook-review` under `agent-skills/ops/`: an on-request, read-only review of the user's Microsoft OneNote notebooks through a OneNote connector. It confirms the user asked before reading, maps notebooks in one call to stay inside the Microsoft Graph request limit, skips notebooks the user does not own, notes embedded images and attachments as not read, cites every fact as notebook / section / page, marks sensitive pages without copying them, and gives write-safety rules for any later write the user approves. The ops suite count in the top-level README and in `agent-skills/README.md` goes from 6 to 7.
+
 ## [1.6.0] - 2026-12-17
 
 ### Changed
