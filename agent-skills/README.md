@@ -69,7 +69,7 @@ Four quality-gate skills.
 
 ## ops
 
-Six operations skills.
+Seven operations skills.
 
 | Skill | What it does |
 |---|---|
@@ -79,6 +79,7 @@ Six operations skills.
 | [`retail-stock-check`](ops/retail-stock-check/SKILL.md) | Read-only price and stock check at one or more retailers, with links. Never buys. |
 | [`donation-pickup`](ops/donation-pickup/SKILL.md) | Guest booking for a free home donation pickup, with no invented personal data. The Salvation Army site is the worked example, not a hard requirement. |
 | [`travel-same-constraint-compare`](ops/travel-same-constraint-compare/SKILL.md) | Ranks trip options under locked dates, party, budget, and hard constraints, with working links. Draft only; never books. |
+| [`sunday-onenote-notebook-review`](ops/sunday-onenote-notebook-review/SKILL.md) | Read-only review of the user's Microsoft OneNote notebooks through a OneNote connector, only when the user asks, with every fact cited as notebook / section / page. |
 
 ## research
 
