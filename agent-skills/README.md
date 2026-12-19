@@ -58,7 +58,7 @@ Six writing skills (`x-banner` uses `video-edit-check` for video finishing).
 
 ## quality-gates
 
-Five quality-gate skills.
+Six quality-gate skills.
 
 | Skill | What it does |
 |---|---|
@@ -67,10 +67,11 @@ Five quality-gate skills.
 | [`grill-me-pass`](quality-gates/grill-me-pass/SKILL.md) | Devil's-advocate review of a plan, report, decision, or draft by a fresh challenger with no shared context. Does not create a new agent just for this review. |
 | [`reference-diff-gate`](quality-gates/reference-diff-gate/SKILL.md) | Diffs a draft against a locked reference format (field order, exact strings, settings, banned values, word-repeat limits) and returns PASS or FAIL per check. |
 | [`zero-to-one`](quality-gates/zero-to-one/SKILL.md) | Applies First Principles Thinking in seven steps (objective, constraints, facts, unknowns, solution, assumptions, challenge) before recommending, with a when-not-to-use boundary, quick and deep depth modes, a five-question assumption-finding checklist on Step 3 beliefs, a subtract or do-nothing check, and a done check. Adapted from @Michael_Fenech_'s `start-from-zero` skill, credited in the file. The checklist questions are credited to @Av1dlive in the file. |
+| [`self-check-deliverable`](quality-gates/self-check-deliverable/SKILL.md) | Pre-send checklist for user-facing packs and reports: goal and problem fit, the original ask, sources, broken-link disclosure, plain words and acronyms, lead plus bullets, escalate labels, numbered decisions, closed items, and the figure realism sheet on visuals with people. A self-score, never a replacement for a named checker. |
 
 ## ops
 
-Seven operations skills.
+Nine operations skills.
 
 | Skill | What it does |
 |---|---|
@@ -81,6 +82,8 @@ Seven operations skills.
 | [`donation-pickup`](ops/donation-pickup/SKILL.md) | Guest booking for a free home donation pickup, with no invented personal data. The Salvation Army site is the worked example, not a hard requirement. |
 | [`travel-same-constraint-compare`](ops/travel-same-constraint-compare/SKILL.md) | Ranks trip options under locked dates, party, budget, and hard constraints, with working links. Draft only; never books. |
 | [`sunday-onenote-notebook-review`](ops/sunday-onenote-notebook-review/SKILL.md) | Read-only review of the user's Microsoft OneNote notebooks through a OneNote connector, only when the user asks, with every fact cited as notebook / section / page. |
+| [`ai-team-maturity-coach`](ops/ai-team-maturity-coach/SKILL.md) | Places each team member on 5 AI adoption levels from manager-supplied examples, scores readiness and capability, names the blocker, and picks one next-level practice task with a check. Coaching, not rating. |
+| [`household-bill-investigator`](ops/household-bill-investigator/SKILL.md) | Logs each new household bill, explains increases line by line, checks published pricing, compares alternatives, and drafts a negotiation for the owner's approval, then follows up and verifies. Also a subscription savings sweep. Never sends, cancels, switches or pays without the owner's yes. |
 
 ## research
 
