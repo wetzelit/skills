@@ -52,5 +52,5 @@ Before delivering, confirm:
 - **Original author:** Michael Fenech (`@Michael_Fenech_`, "Michael | AI + Agents")
 - **Original skill name:** `start-from-zero` ("Start From Zero")
 - **Source:** https://x.com/Michael_Fenech_/status/2132566797920379028
-- **Version / date copied:** Post published 14 Dec 2026 (2026-12-14T20:02:00Z)
+- **Version / date copied:** Post published 2026-12-14T20:02:00Z
 - **License:** No explicit license stated in the source X post; shared publicly as a copy-and-use Grok Bot skill prompt. Adapted as `zero-to-one`.
