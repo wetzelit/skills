@@ -19,7 +19,7 @@ This repository is the source of truth for these generic skills. Improvements ar
 |---|---|---|
 | `music-video-studio` | 24 | Plan, make and check music videos, cinematic topic videos, narrated explainers and edits of existing footage with AI (artificial intelligence) tools. Test clip first, spend and posting only with an explicit yes, no text over faces, warm expressive characters. See `agent-skills/README.md` for the full list. |
 | `writing` | 6 | Written explainers, meaning-preserving revision, still or short animated banners and thought-leadership articles, a short outbound-message cut, and a read-only review of yesterday's posts on X. |
-| `quality-gates` | 4 | Stress-test ideas, cite or mark unknown, a devil's-advocate review, and a character-for-character reference-format gate. |
+| `quality-gates` | 5 | Stress-test ideas, cite or mark unknown, a devil's-advocate review, a character-for-character reference-format gate, and a seven-step First Principles problem-solving method. |
 | `ops` | 7 | Project plans, a just-in-time meeting card, a long-run task brief, a read-only price and stock check, a donation pickup booking, same-constraint trip comparisons, and an on-request read-only review of Microsoft OneNote notebooks. |
 | `research` | 5 | Framed web research, cheapest-first page extraction, official United States (US) equity index notices, a weekly public-source account rundown, and key points from a dropped video link. |
 | `extract-taste` | 1 | Turn a visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, a signature moment and key elements, for an agent to build from. |
