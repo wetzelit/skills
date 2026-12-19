@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.8.0] - 2026-12-19
+
+### Added
+- `zero-to-one` under `agent-skills/quality-gates/`: a seven-step First Principles Thinking method (objective, constraints, facts, unknowns, solution, assumptions, challenge) for problems, recommendations and designs where the conventional answer might overlook a better solution. It adds a when-not-to-use boundary for routine lookups and straightforward execution, quick and deep depth modes, concrete numbers for constraints, a stop-or-proceed rule for unknowns, a subtract or do-nothing check before building a fix, and a done check. Adapted from Michael Fenech's (`@Michael_Fenech_`) `start-from-zero` skill, with the source credit kept in the file. The quality-gates suite count in the top-level README and in `agent-skills/README.md` goes from 4 to 5.
+
 ## [1.7.0] - 2026-12-18
 
 ### Added

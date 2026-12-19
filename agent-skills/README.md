@@ -58,7 +58,7 @@ Six writing skills (`x-banner` uses `video-edit-check` for video finishing).
 
 ## quality-gates
 
-Four quality-gate skills.
+Five quality-gate skills.
 
 | Skill | What it does |
 |---|---|
@@ -66,6 +66,7 @@ Four quality-gate skills.
 | [`cite-or-unknown`](quality-gates/cite-or-unknown/SKILL.md) | Checks each claim against the primary source first, cites the source and its date, and marks anything unsupported as unknown or stale. Never guesses. |
 | [`grill-me-pass`](quality-gates/grill-me-pass/SKILL.md) | Devil's-advocate review of a plan, report, decision, or draft by a fresh challenger with no shared context. Does not create a new agent just for this review. |
 | [`reference-diff-gate`](quality-gates/reference-diff-gate/SKILL.md) | Diffs a draft against a locked reference format (field order, exact strings, settings, banned values, word-repeat limits) and returns PASS or FAIL per check. |
+| [`zero-to-one`](quality-gates/zero-to-one/SKILL.md) | Applies First Principles Thinking in seven steps (objective, constraints, facts, unknowns, solution, assumptions, challenge) before recommending, with a when-not-to-use boundary, quick and deep depth modes, a subtract or do-nothing check, and a done check. Adapted from @Michael_Fenech_'s `start-from-zero` skill, credited in the file. |
 
 ## ops
 
