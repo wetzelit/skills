@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.9.0] - 2026-12-19
+
+### Changed
+- `zero-to-one` gains an assumption-finding checklist after Step 3 (The Facts). Each Step 3 belief is run through five questions: what am I sure is true, what is this made of, who set this requirement, what happens if I delete this, and what would I build if nobody had built it before. Deep mode works through all five; Quick mode applies the ones most likely to matter. The five questions come from Slide 7, Section 14 of Avid (`@Av1dlive`), "Elon Musk on how to solve any problem": https://x.com/Av1dlive/status/2134010858946900297/photo/7. The credit is kept in the file.
+
 ## [1.8.0] - 2026-12-19
 
 ### Added

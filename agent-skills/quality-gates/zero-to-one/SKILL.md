@@ -25,6 +25,14 @@ Identify the constraints that cannot be ignored — time, money, people, resourc
 ### 3 - THE FACTS
 Identify what is known to be true. Clearly separate verified facts from assumptions, and challenge any assumption that could materially influence the outcome.
 
+#### Assumption-finding checklist (run on Step 3 beliefs)
+Run each belief through these five questions; in Deep mode work through all five, and in Quick mode apply the ones most likely to matter.
+1. **What am I sure is true?** If the honest answer is "everyone says so", it is an assumption.
+2. **What is this made of?** Break the thing into its parts and price or test each part on its own.
+3. **Who set this requirement?** If nobody can name the person, question it.
+4. **What happens if I delete this?** If nothing breaks, it was never needed.
+5. **What would I build if nobody had built it before?** The answer often shows the option you have been ignoring.
+
 ### 4 - THE UNKNOWNS
 Identify the one or two missing pieces of information that could materially change the recommendation. **Stop-or-proceed rule:** stop and ask the user only if a missing fact would flip the recommendation; otherwise state your working assumption clearly, keep going, and flag it in Step 6.
 
@@ -54,3 +62,4 @@ Before delivering, confirm:
 - **Source:** https://x.com/Michael_Fenech_/status/2132566797920379028
 - **Version / date copied:** Post published 2026-12-14T20:02:00Z
 - **License:** No explicit license stated in the source X post; shared publicly as a copy-and-use Grok Bot skill prompt. Adapted as `zero-to-one`.
+- **Assumption-finding checklist:** the five questions come from Slide 7, Section 14 of Avid (`@Av1dlive`), "Elon Musk on how to solve any problem": https://x.com/Av1dlive/status/2134010858946900297/photo/7 (added 2026-12-19).
