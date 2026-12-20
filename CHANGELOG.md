@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.9.0] - 2026-12-20
+
+### Changed
+- `extract-taste` adds two optional steps after "Building with a taste", for when a taste guides a web page or web user interface (UI) build. An optional DESIGN.md visual-token spec is written next to the canvas: palette tokens by semantic role, typography, layout and rhythm, motion and states, and 3 to 5 Do and Avoid guardrails, kept original with no third-party prose, brand assets or proprietary fonts. An optional 6-point pre-ship UI critique checklist runs on the rendered view before delivery: hierarchy, contrast and legibility, spacing and alignment, token discipline, interactive states and width fit, and zero clutter or filler. The description names both additions.
+
 ## [1.8.0] - 2026-12-19
 
 ### Added
