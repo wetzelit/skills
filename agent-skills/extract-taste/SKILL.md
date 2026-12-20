@@ -1,6 +1,6 @@
 ---
 name: extract-taste
-description: 'Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build "in the style of" something, or when building with a canvas already in taste/.'
+description: 'Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, plus an optional DESIGN.md visual-token spec and pre-ship user interface (UI) critique checklist for web pages and web UI, for an agent to build from. Use when asked to extract, capture or study a style, to build "in the style of" something, or when building with a canvas already in taste/.'
 ---
 
 # Extract taste
@@ -227,6 +227,41 @@ Palette, Fonts, Type scale and Signature, the elements the work needs, and the A
 Copy the values block as is, reuse the pieces' CSS directly, and hold every rule and Avoid. Where
 the canvas is silent, choose what the Application piece would. Never bring in the source's name,
 words or pictures.
+
+## Optional: DESIGN.md visual-token spec (for web pages and web UI)
+
+When an extracted taste will guide a web page or web user interface (UI) build (beyond a single static visual),
+also write a concise `taste/<source-slug>/DESIGN.md` alongside `index.html` so any builder can
+apply the visual system consistently without re-measuring:
+
+- **Palette tokens:** hex/RGBA values by semantic role (ground, surface, elevated panel, primary ink,
+  muted ink, hairline border, primary accent, semantic status colours).
+- **Typography:** font families (with open-licence swaps), weight map, size/line-height/tracking
+  scale for display, headings, body, metadata, and tabular numbers.
+- **Layout and rhythm:** column proportions, section-vs-item spacing ratios, border widths, corner
+  radii for controls vs. panels, and elevation/shadow rules.
+- **Motion and states:** hover/focus/active transitions, timing curves, and `prefers-reduced-motion`
+  fallback.
+- **Guardrails:** 3–5 explicit "Do" and "Avoid" rules. Keep `DESIGN.md` 100% original: never copy
+  third-party prose, brand assets, or proprietary font files.
+
+## Optional: Pre-ship UI critique checklist (for web pages and web UI)
+
+Before delivering a web page or UI built with a taste, run a quick 6-point critique pass on the
+rendered view and fix any misses:
+
+1. **Hierarchy and first-glance scan:** The title, primary takeaway or metric, and main interactive
+   control read immediately without competing focal points.
+2. **Contrast and legibility:** Body text, muted labels, table headers, and status pills stay clearly
+   readable on their actual surface (no harsh pure-white glare on dark or low-contrast grey on light).
+3. **Spacing and alignment:** Even section rhythm, clean card padding, no clipped text, awkward wraps,
+   or misaligned columns.
+4. **Token discipline:** Every colour, radius, border, and font weight matches the declared `:root`
+   values or `DESIGN.md`: no stray default styles or unstyled native controls.
+5. **Interactive states and width fit:** Buttons, tabs, filters, and inputs have visible hover, active,
+   and keyboard focus states, and the layout holds cleanly at both desktop and narrow widths.
+6. **Zero clutter or filler:** Remove decorative gradients that add noise, redundant badges, generic
+   filler copy, and flat placeholder boxes.
 
 ## Without Chrome
 
