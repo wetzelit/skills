@@ -71,7 +71,7 @@ Six quality-gate skills.
 
 ## ops
 
-Nine operations skills.
+Ten operations skills.
 
 | Skill | What it does |
 |---|---|
@@ -84,10 +84,11 @@ Nine operations skills.
 | [`sunday-onenote-notebook-review`](ops/sunday-onenote-notebook-review/SKILL.md) | Read-only review of the user's Microsoft OneNote notebooks through a OneNote connector, only when the user asks, with every fact cited as notebook / section / page. |
 | [`ai-team-maturity-coach`](ops/ai-team-maturity-coach/SKILL.md) | Places each team member on 5 AI adoption levels from manager-supplied examples, scores readiness and capability, names the blocker, and picks one next-level practice task with a check. Coaching, not rating. |
 | [`household-bill-investigator`](ops/household-bill-investigator/SKILL.md) | Logs each new household bill, explains increases line by line, checks published pricing, compares alternatives, and drafts a negotiation for the owner's approval, then follows up and verifies. Also a subscription savings sweep. Never sends, cancels, switches or pays without the owner's yes. |
+| [`usage-analysis`](ops/usage-analysis/SKILL.md) | Breaks down an AI usage export (CSV, comma-separated values) by agent, automation, kind, hour and model, finds the drivers of a jump, proposes cuts tagged internal or needs owner, and computes a weekly usage pace label. Every number comes from the export or a named evidence file. |
 
 ## research
 
-Five research skills.
+Six research skills.
 
 | Skill | What it does |
 |---|---|
@@ -96,6 +97,7 @@ Five research skills.
 | [`official-index-watch`](research/official-index-watch/SKILL.md) | Official United States (US) equity index addition and deletion notices only, plus an optional revenue-growth screen. Informational; no trading advice. |
 | [`account-media-rundown`](research/account-media-rundown/SKILL.md) | Weekly new-only public-source rundown on one named account, with takeaways and a buying-signal flag. Public sources only. |
 | [`dropped-video-link`](research/dropped-video-link/SKILL.md) | Key points from a video link, sourced only from the video itself, with timestamps. |
+| [`xfinance`](research/xfinance/SKILL.md) | Deep stock and market analysis for a ticker: snapshot, financials, valuation, charts and analyst consensus, with every number sourced and cross-checked. Public-market research, not advice; no buy or sell calls. |
 
 ## Adding a suite
 

@@ -2,6 +2,13 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.10.0] - 2026-12-21
+
+### Added
+- `usage-analysis` under `agent-skills/ops/`: breaks down an AI (artificial intelligence) usage export (comma-separated values, CSV) by agent, automation, kind, hour and model, reconciles totals, attributes IDs (identifiers) to jobs, rules out ordinary causes, finds the drivers, reports gaps, and proposes 2 to 4 cuts tagged internal or needs owner, never applied without the owner. A weekly pace gauge section labels weekly usage on pace, under or over. Every number comes from the export or a named evidence file.
+- `xfinance` under `agent-skills/research/`: deep stock and market analysis for a ticker, with a snapshot table, key financials, valuation metrics, 4 or more charts, analyst consensus, risks and thesis, plus an optional durability and AI disruption screen. Every number carries its source and as-of time, and the price and one headline figure are cross-checked. Public-market research, not advice; no buy or sell calls.
+- The ops suite count in the top-level README and in `agent-skills/README.md` goes from 9 to 10, and the research suite count goes from 5 to 6.
+
 ## [1.9.0] - 2026-12-20
 
 ### Changed
