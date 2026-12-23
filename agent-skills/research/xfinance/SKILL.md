@@ -1,6 +1,6 @@
 ---
 name: "xfinance"
-description: "Use this for /xfinance or any request for deep stock analysis, ticker data, financials, charts, or market insights. Always deliver rich visual output with charts and concise insights."
+description: "Use this for /xfinance or any request for deep stock analysis, ticker data, financials, charts, or market insights. Always deliver rich visual output with charts and concise insights. Core behavior: rich visual output from a mandatory workflow."
 ---
 # Stock and market analysis: deep stock analysis (full visual default)
 
