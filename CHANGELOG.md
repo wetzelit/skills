@@ -2,6 +2,12 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.12.0] - 2026-12-26
+
+### Added
+- `email-to-calendar-sweep` under `agent-skills/ops/`: a generic routine recipe that sweeps new email for dated school or family items and puts them on one target calendar. Specifics live in a config file the calling routine names. It dedupes before each write, reads each event back, never invents times or details, asks once about unclear items, and files quiet runs too. Shared or group calendars are written only when the config records the owner's explicit yes.
+- The ops suite count in the top-level README and in `agent-skills/README.md` goes from 10 to 11.
+
 ## [1.11.0] - 2026-12-23
 
 ### Changed
