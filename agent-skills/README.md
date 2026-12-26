@@ -71,7 +71,7 @@ Six quality-gate skills.
 
 ## ops
 
-Ten operations skills.
+Eleven operations skills.
 
 | Skill | What it does |
 |---|---|
@@ -85,6 +85,7 @@ Ten operations skills.
 | [`ai-team-maturity-coach`](ops/ai-team-maturity-coach/SKILL.md) | Places each team member on 5 AI adoption levels from manager-supplied examples, scores readiness and capability, names the blocker, and picks one next-level practice task with a check. Coaching, not rating. |
 | [`household-bill-investigator`](ops/household-bill-investigator/SKILL.md) | Logs each new household bill, explains increases line by line, checks published pricing, compares alternatives, and drafts a negotiation for the owner's approval, then follows up and verifies. Also a subscription savings sweep. Never sends, cancels, switches or pays without the owner's yes. |
 | [`usage-analysis`](ops/usage-analysis/SKILL.md) | Breaks down an AI usage export (CSV, comma-separated values) by agent, automation, kind, hour and model, finds the drivers of a jump, proposes cuts tagged internal or needs owner, and computes a weekly usage pace label. Every number comes from the export or a named evidence file. |
+| [`email-to-calendar-sweep`](ops/email-to-calendar-sweep/SKILL.md) | Sweeps new email for dated school or family items and adds them to one target calendar, with dedupe, read-back, and no invented times or details. |
 
 ## research
 
