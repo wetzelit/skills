@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.13.0] - 2026-12-27
+
+### Changed
+- `long-run-task-brief` adds a step-level checkpoint and resume contract (for jobs over 10 tool calls or 5 minutes, keep a state file of named phases, artifact paths and idempotent side-effect keys, and resume from the first phase not done) and bounded subagent handoff rules (subagents save bulky raw outputs to an artifacts folder and return a compact summary of at most 15 bullets, artifact paths and a pass/fail check).
+
 ## [1.12.0] - 2026-12-26
 
 ### Added
