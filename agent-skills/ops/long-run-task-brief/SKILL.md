@@ -68,8 +68,19 @@ Use when one job must cover many sites, accounts, sources, or files. Split it in
 
 Inbox month-one triage: checkpoints after each label batch; park "is this spam?" into a review list; default keep unknown personal mail; stop on send or delete; escalate on legal or finance questions; if no reply, finish the scripted sorts and stop. Not: pinging the user on every ambiguous newsletter.
 
+## Step-level checkpoint and resume contract
+
+- Before starting any job expected to take more than 10 tool calls or more than 5 minutes, create a state file in the job's working folder, for example `<task>/state.json`. Record the named phases with a status of `pending`, `in_progress`, or `done`, the output artifact paths, and idempotent keys for side effects (the links or ids of notes, files, or pull requests already written).
+- On retry or resumption after an interruption, read the state file first and resume strictly from the first phase that is not `done`. Never re-run completed fetch or write phases.
+
+## Bounded subagent handoff schemas
+
+- Every delegated subagent must write bulky raw outputs (HTML, mail dumps, API payloads) to an artifacts folder in the job's working folder, for example `<task>/artifacts/`, and return only a compact structured summary: at most 15 bullets, plus the artifact file paths and a pass/fail check.
+- Never pass raw multi-kilobyte tool dumps back up to the parent context window.
+
 ## Source credit
 
 - Six-part long-run control method adapted from Michael Fenech (@Michael_Fenech_), https://x.com/Michael_Fenech_/status/2105333604939108362, posted 2026-09-30. License: none stated; method re-expressed, no text copied.
 - Small units: idea from Lauren Tan's talk (2026-10-10; public link not found). License: none stated; method re-expressed, no text copied.
 - Phased scans: idea cue from the Claude Platform release notes, 2026-10-09, https://platform.claude.com/docs/en/release-notes/overview#october-9-2026 ("A workflow is a program that runs many agents in phases and combines their results"). The four phases, worker cap, and stop rule in this skill are this skill's own choices, not from Anthropic.
+- Step-level checkpointing and bounded subagent handoffs: clean-room patterns adapted from LangGraph durable execution and subgraphs, and from LangChain Deep Agents context isolation (LangChain, Inc., MIT). No code or text copied.
