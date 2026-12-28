@@ -2,6 +2,13 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.14.0] - 2026-12-28
+
+### Added
+- `agent-eval-trace` under `agent-skills/ops/`: logs one local JSONL (JSON Lines) line per major step, has every run write an output envelope (`status`, `sources_checked`, `sources_ok`, `failures`), and adds each envelope, clean runs included, to an open-failure queue. A failure stays open until a regression test and a verified clean run are both recorded, or a won't-fix reason is given. A weekly-style review checks drift, prints a short brief, and stops early when nothing is open. A golden dataset of sanitized past misses, with at least 20% held back for validation, is checked before a routine or skill change ships.
+- `durable-workflow-checkpoint` under `agent-skills/ops/`: keeps one `state.json` per run with each step's status and artifact, written atomically, so a retry or resume skips finished steps. Outside writes use a deterministic idempotency key and a read-before-write lookup, so retries do not create duplicates. A decision that waits on the user is saved as a staged record with the exact proposed action and a status (`awaiting_user`, `approved`, `declined`, `executed`), and runs only after the user's explicit yes.
+- The ops suite count in the top-level README and in `agent-skills/README.md` goes from 11 to 13.
+
 ## [1.13.0] - 2026-12-27
 
 ### Changed
