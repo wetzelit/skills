@@ -71,7 +71,7 @@ Six quality-gate skills.
 
 ## ops
 
-Eleven operations skills.
+Thirteen operations skills.
 
 | Skill | What it does |
 |---|---|
@@ -86,6 +86,8 @@ Eleven operations skills.
 | [`household-bill-investigator`](ops/household-bill-investigator/SKILL.md) | Logs each new household bill, explains increases line by line, checks published pricing, compares alternatives, and drafts a negotiation for the owner's approval, then follows up and verifies. Also a subscription savings sweep. Never sends, cancels, switches or pays without the owner's yes. |
 | [`usage-analysis`](ops/usage-analysis/SKILL.md) | Breaks down an AI usage export (CSV, comma-separated values) by agent, automation, kind, hour and model, finds the drivers of a jump, proposes cuts tagged internal or needs owner, and computes a weekly usage pace label. Every number comes from the export or a named evidence file. |
 | [`email-to-calendar-sweep`](ops/email-to-calendar-sweep/SKILL.md) | Sweeps new email for dated school or family items and adds them to one target calendar, with dedupe, read-back, and no invented times or details. |
+| [`agent-eval-trace`](ops/agent-eval-trace/SKILL.md) | Logs local JSONL (JSON Lines) traces for agent runs, keeps an open-failure queue until each failure has a regression test and a clean run, and checks changes against a golden dataset of past misses. |
+| [`durable-workflow-checkpoint`](ops/durable-workflow-checkpoint/SKILL.md) | Keeps a step-level `state.json` checkpoint, idempotent keys for outside writes, and saved pause-and-resume records for user decisions, so retries and resumes never repeat work or create duplicates. |
 
 ## research
 
