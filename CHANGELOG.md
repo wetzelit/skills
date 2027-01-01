@@ -2,6 +2,11 @@
 
 All notable changes to this repository. Dates are Coordinated Universal Time (UTC), written as year-month-day.
 
+## [1.15.0] - 2027-01-01
+
+### Changed
+- `web-extraction-order` adds handling for incomplete reads and failed feeds: reuse today's successful headline feed scans, save cited articles and check full reading coverage before handoff, respect access limits, and save source documents as Portable Document Format (PDF) files with a labeled text fallback.
+
 ## [1.14.0] - 2026-12-28
 
 ### Added
