@@ -38,3 +38,9 @@ Filter in code first: cut big inputs (inbox sweeps, ledger reads, transcripts, l
 ## Test
 
 Pull today's active weather alerts for New York State from the National Weather Service. Pass = the report names method 2 (a plain script against the public `api.weather.gov` JSON feed) and why methods 0–1 did not apply, the alert count matches the feed's own count, only the needed fields reach the model, and no browser or screenshots were used. Rerun with the feed uniform resource locator (URL) mistyped: pass = the failed method is reported and logged before any fallback.
+
+## Incomplete reads and failed feeds
+- **Headline feeds.** Before making another request, check today's saved scan. Reuse a feed that today's scan successfully retrieved.
+- **Cited articles.** Save each cited article to a file and read the saved file completely. Before handing off, run a coverage check: record each source as fully read, partially read, missed, blocked, or not needed, and record whether it is cited. Report every gap with its reason. For a cited source with a gap, use a fully read independent alternative source, or drop the claim.
+- **Access limits still apply.** A 401 (unauthorized), 403 (forbidden), CAPTCHA or block page means stop on that URL. Do not fetch it another way.
+- **Source Portable Document Format (PDF) files.** Save each source PDF once. If a single rendering attempt fails or times out, create a clearly labeled text PDF from text already read, and skip rendering for later PDFs in the same run. If no text is available, report the PDF as skipped. Never create a fallback copy to get around an access refusal.
